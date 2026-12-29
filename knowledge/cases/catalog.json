@@ -1,0 +1,47 @@
+{
+  "version": "public-preview-v0.1.0",
+  "categories": [
+    {
+      "id": "classical_original",
+      "label": "古籍原载",
+      "note": "古籍正文直接载有该盘与该判断，出处可回查。"
+    },
+    {
+      "id": "classical_commentary",
+      "label": "古籍注家",
+      "note": "注家或评注者所加，非原文正文。"
+    },
+    {
+      "id": "public_practice",
+      "label": "公开实战",
+      "note": "公开出版物或网络公开命例，须记原始来源与采集日期。"
+    },
+    {
+      "id": "teaching_inference",
+      "label": "教学推演",
+      "note": "为说明规则而构造，不对应真实人物；必须显式标注。"
+    },
+    {
+      "id": "user_own",
+      "label": "用户自有",
+      "note": "用户提供的命盘，须记提供方式与授权范围。"
+    },
+    {
+      "id": "blind_eval",
+      "label": "盲测评估",
+      "note": "只向程序提供四柱与待问事项，答案另存，不得随输入下发。"
+    }
+  ],
+  "reviewStatus": [
+    "pending_review",
+    "verified",
+    "rejected"
+  ],
+  "trustLevels": [
+    "historical_record",
+    "reference_observation",
+    "synthetic"
+  ],
+  "counts": {},
+  "cases": []
+}

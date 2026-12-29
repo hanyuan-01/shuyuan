@@ -1,0 +1,815 @@
+{
+  "version": "2026-12-06.5",
+  "schools": [
+    {
+      "id": "foundations",
+      "name": "阴阳五行基础",
+      "scope": "查传统术数共用的阴阳、五行与干支概念。"
+    },
+    {
+      "id": "stellar",
+      "name": "传统星命参考",
+      "scope": "按传本核对星命文献、术语和方法。"
+    },
+    {
+      "id": "verse",
+      "name": "命理赋文",
+      "scope": "以篇为单位保存原文、传本和注文。"
+    },
+    {
+      "id": "ziping",
+      "name": "子平体系",
+      "scope": "按日主及月令研究格局、扶抑等多个取法。"
+    },
+    {
+      "id": "luming",
+      "name": "禄命与纳音传统",
+      "scope": "查纳音、禄马及其他传统资料。"
+    },
+    {
+      "id": "blind",
+      "name": "盲派",
+      "scope": "先登记有作者与版本可核对的段氏资料。别支资料按实际传承另列。"
+    }
+  ],
+  "categories": [
+    {
+      "id": "ziping",
+      "name": "子平格局",
+      "scope": "以月令、日主、成败救应与取运为检索入口。"
+    },
+    {
+      "id": "climate",
+      "name": "调候取用",
+      "scope": "按日干、月令和寒暖燥湿检索。"
+    },
+    {
+      "id": "balance",
+      "name": "旺衰与体用",
+      "scope": "按得令、根气、强弱、流通与体用检索。"
+    },
+    {
+      "id": "remedy",
+      "name": "病药取用",
+      "scope": "查格局或命局的主要阻碍，以及缓解它的具体条件。"
+    },
+    {
+      "id": "luming",
+      "name": "禄命、纳音与神煞",
+      "scope": "按明确的起查依据、目标和柱位检索。"
+    },
+    {
+      "id": "hour",
+      "name": "按日干月令时辰取例",
+      "scope": "按日干、月支、时辰查韦氏取例。"
+    },
+    {
+      "id": "timing",
+      "name": "岁运与起运",
+      "scope": "检索顺逆、交节、起运折算和岁运配合。"
+    },
+    {
+      "id": "support",
+      "name": "扶抑取用",
+      "scope": "按日主强弱、根气及具体扶抑对象检索。"
+    },
+    {
+      "id": "bridge",
+      "name": "通关取用",
+      "scope": "按两种力量对峙、通关条件和引化方式检索。"
+    },
+    {
+      "id": "special",
+      "name": "专旺、从格与化格",
+      "scope": "按气势偏向、顺从条件、合化或破格检索。"
+    },
+    {
+      "id": "image",
+      "name": "宾主与象法",
+      "scope": "保留具体作者、判别方法和使用条件。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "zq-nlc",
+      "book": "子平真诠",
+      "author": "清·沈孝瞻",
+      "edition": "世界图书馆本·国图藏扫描对照",
+      "layer": "正文",
+      "url": "https://changxianyi.com/guji/ziping/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "zq-xu",
+      "book": "子平真诠评注",
+      "author": "徐乐吾",
+      "edition": "古籍典藏电子录文",
+      "layer": "评注",
+      "url": "https://luckclub.cn/bazi/002/033/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "ditian-jy",
+      "book": "滴天髓辑要",
+      "author": "传统题刘基；《辑要》题陈之遴辑",
+      "edition": "常先·维基文库电子参考本 ws-20260914",
+      "layer": "正文与古注",
+      "url": "https://changxianyi.com/guji/ditian/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "ditian-cw",
+      "book": "滴天髓阐微",
+      "author": "任铁樵注",
+      "edition": "中国哲学书电子化计划电子录文",
+      "layer": "古注",
+      "url": "https://ctext.org/wiki.pl?chapter=826601&if=en",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "qiongtong",
+      "book": "穷通宝鉴",
+      "author": "传统题余春台辑",
+      "edition": "常先电子参考本 ws-20260914",
+      "layer": "正文",
+      "url": "https://changxianyi.com/guji/qiongtong/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "shenfeng",
+      "book": "神峰通考",
+      "author": "明·张楠",
+      "edition": "全经网电子正文；按章题定位",
+      "layer": "正文",
+      "url": "https://www.qj.hk/jingdian/book/920/13395.html",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "sanming",
+      "book": "三命通会",
+      "author": "明·万民英",
+      "edition": "《四库全书》本电子录文",
+      "layer": "汇编古籍正文",
+      "url": "https://zh.wikisource.org/wiki/三命通會_(四庫全書本)/全覽",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "wuxing",
+      "book": "五行精纪",
+      "author": "宋·廖中",
+      "edition": "识典古籍·海虞瞿氏恬裕斋抄本电子录文",
+      "layer": "汇编古籍正文",
+      "url": "https://www.shidianguji.com/book/7533808921945833506/chapter/1l9qoao7c0npm",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "yuanhai",
+      "book": "渊海子平",
+      "author": "传统题徐大升",
+      "edition": "维基文库电子录文",
+      "layer": "汇编古籍正文",
+      "url": "https://zh.wikisource.org/wiki/淵海子平",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "tiyao",
+      "book": "八字提要",
+      "author": "韦千里",
+      "edition": "国图藏扫描 NLC511-51003343-75959",
+      "layer": "近代原著",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC511-51003343-75959_八字提要.pdf",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "mingliyueyan",
+      "book": "精选命理约言",
+      "author": "清·陈素庵原著；韦千里选辑",
+      "edition": "国图藏影印本 NLC416-17jh002578-109774",
+      "layer": "古籍及近代选辑",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/NLC416-17jh002578-109774_%E7%B2%BE%E9%81%B8%E5%91%BD%E7%90%86%E7%B4%84%E8%A8%80.pdf#page=25",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "duan-lixiang",
+      "book": "段氏理象学：盲派命理研究",
+      "author": "段建业",
+      "edition": "中国商业出版社，2011｜ISBN 9787504474575",
+      "layer": "现代著作书目",
+      "url": "https://se.zhangyue.com/book/detail?appId=a6092575&bookId=13254315&bookType=1",
+      "schoolIds": [
+        "blind"
+      ]
+    },
+    {
+      "id": "duan-zhenbao",
+      "book": "命理珍宝［盲派命学］",
+      "author": "段建业",
+      "edition": "中国哲学文化协进会，2004｜ISBN 9789627943495",
+      "layer": "现代著作书目",
+      "url": "https://play.google.com/store/books/details?id=Sbx8EAAAQBAJ",
+      "schoolIds": [
+        "blind"
+      ]
+    },
+    {
+      "id": "duan-mangpai",
+      "book": "盲派命理",
+      "author": "段建业",
+      "edition": "香港时轮造化｜ISBN 9789810548766（书商著录）",
+      "layer": "现代著作书目",
+      "url": "https://www.xinyi.hk/goods-2637.html?from=rss",
+      "schoolIds": [
+        "blind"
+      ]
+    },
+    {
+      "id": "qianli-minggao",
+      "book": "千里命稿",
+      "author": "韦千里",
+      "edition": "国图藏影印 NLC416-01jh000372-10197",
+      "layer": "近代原著",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC416-01jh000372-10197_千里命稿.pdf",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "mingli-tanyuan",
+      "book": "命理探原",
+      "author": "袁树珊",
+      "edition": "馆藏《新命理探原》影印对照",
+      "layer": "近代原著",
+      "url": "https://commons.wikimedia.org/wiki/File:NCL-000002203_新命理探原.pdf",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "guagua-ji",
+      "book": "呱呱集",
+      "author": "韦千里",
+      "edition": "公开书目；初刊与后出版本待核",
+      "layer": "近代命例",
+      "url": "https://taoly.app/library/bazi/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "wuxing-dayi",
+      "book": "五行大义",
+      "author": "隋·萧吉",
+      "edition": "中国哲学书电子化计划影印",
+      "layer": "基础理论正文",
+      "url": "https://ctext.org/library.pl?if=gb&res=87840",
+      "schoolIds": [
+        "foundations"
+      ]
+    },
+    {
+      "id": "zaohua-yuanyao-pingzhu",
+      "book": "造化元钥评注",
+      "author": "徐乐吾评注",
+      "edition": "公开影印；版次待核",
+      "layer": "近代评注",
+      "url": "https://vr-d.com/pdf-file/命理/造化元钥评注.pdf",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "ziping-guanjian",
+      "book": "子平管见",
+      "author": "作者题署待底本核定",
+      "edition": "馆藏目录及公开录文线索",
+      "layer": "子平文献",
+      "url": "https://shuyuan.zhiming.life/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "yuding-ziping",
+      "book": "御定子平",
+      "author": "作者题署待底本核定",
+      "edition": "公开录文线索",
+      "layer": "子平文献",
+      "url": "https://shuyuan.zhiming.life/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "ditian-yuanwen",
+      "book": "滴天髓·原文",
+      "author": "传统题刘基；作者题署待考",
+      "edition": "常先电子书库；原文层待与影印对勘",
+      "layer": "正文",
+      "url": "https://changxianyi.com/guji/ditian/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "mingliyueyan-dianzilu",
+      "book": "命理约言·电子录文（底本待核）",
+      "author": "清·陈素庵原著",
+      "edition": "常先电子录文；与韦氏选辑本的关系待核",
+      "layer": "古籍录文",
+      "url": "https://changxianyi.com/guji/mingli-yueyan/",
+      "schoolIds": [
+        "ziping"
+      ]
+    },
+    {
+      "id": "lixuzhong-mingshu",
+      "book": "李虚中命书",
+      "author": "旧本题鬼谷子撰、李虚中注",
+      "edition": "《四库全书》本电子录文",
+      "layer": "古法正文与注",
+      "url": "https://zh.wikisource.org/wiki/李虛中命書_(四庫全書本)/全覽",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "yuzhao-dingzhenjing",
+      "book": "玉照定真经",
+      "author": "旧题郭璞；张颙注本待核",
+      "edition": "公开张颙注本录文",
+      "layer": "古法正文与注",
+      "url": "https://shuyuan.zhiming.life/",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "luoluzi-xiaoxifu",
+      "book": "珞琭子消息赋",
+      "author": "旧题珞琭子",
+      "edition": "《珞琭子三命消息赋注》电子录文对照",
+      "layer": "古赋正文",
+      "url": "https://zh.wikisource.org/wiki/珞琭子三命消息賦注",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "lantai-miaoxuan",
+      "book": "兰台妙选",
+      "author": "题署待版本核定",
+      "edition": "中国哲学书电子化计划录文对照",
+      "layer": "古法正文",
+      "url": "https://ctext.org/wiki.pl?chapter=747132&if=en",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "xingping-huihai",
+      "book": "星平会海",
+      "author": "作者题署随传本核定",
+      "edition": "公开录文；留意《新刻星平总会命海全编》版本",
+      "layer": "星命与子平汇编",
+      "url": "https://shuyuan.zhiming.life/",
+      "schoolIds": [
+        "ziping",
+        "luming"
+      ]
+    },
+    {
+      "id": "guigu-yiwen",
+      "book": "鬼谷遗文",
+      "author": "题署待考",
+      "edition": "常先电子录文",
+      "layer": "禄命文献",
+      "url": "https://changxianyi.com/guji/guigu-yiwen/",
+      "schoolIds": [
+        "luming"
+      ]
+    },
+    {
+      "id": "xingming-zongkuo",
+      "book": "星命总括",
+      "author": "旧题耶律纯",
+      "edition": "四库本录文对照；据实核卷",
+      "layer": "星命文献",
+      "url": "https://changxianyi.com/guji/xingming-zongkuo/",
+      "schoolIds": [
+        "stellar"
+      ]
+    },
+    {
+      "id": "yuetan-fu",
+      "book": "月谈赋",
+      "author": "题署待考",
+      "edition": "常先赋文录文",
+      "layer": "古赋",
+      "url": "https://changxianyi.com/guji/yuetan/",
+      "schoolIds": [
+        "verse"
+      ]
+    },
+    {
+      "id": "xingming-juegulu",
+      "book": "星命抉古录",
+      "author": "作者题署待底本核定",
+      "edition": "公开书目；版本待核",
+      "layer": "星命文献",
+      "url": "https://taoly.app/library/bazi/",
+      "schoolIds": [
+        "stellar"
+      ]
+    },
+    {
+      "id": "xieji-calendar",
+      "book": "钦定协纪辨方书",
+      "author": "清·允禄等奉敕撰",
+      "edition": "四库全书本电子录文·卷四、卷五、卷三十六",
+      "layer": "择日文献与历书辨讹",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=787340",
+      "schoolIds": [
+        "foundations"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "zq-01",
+      "sourceId": "zq-nlc",
+      "categoryIds": [
+        "ziping"
+      ],
+      "topic": "用神",
+      "title": "从月令着手取用",
+      "location": "〈论用神〉",
+      "url": "https://changxianyi.com/guji/ziping/nlc-yongshen-review-20261005/yongshen/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "zq-02",
+      "sourceId": "zq-nlc",
+      "categoryIds": [
+        "ziping"
+      ],
+      "topic": "正官",
+      "title": "财印同透要看是否相碍",
+      "location": "〈论正官〉",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE.pdf#page=98",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "zq-03",
+      "sourceId": "zq-nlc",
+      "categoryIds": [
+        "ziping"
+      ],
+      "topic": "正官",
+      "title": "金状元例的财印配合",
+      "location": "〈论正官〉金状元命",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE.pdf#page=99",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "zq-04",
+      "sourceId": "zq-xu",
+      "categoryIds": [
+        "ziping",
+        "balance"
+      ],
+      "topic": "正官",
+      "title": "金状元例的取财损印",
+      "location": "〈论正官〉金状元命·徐注",
+      "url": "https://luckclub.cn/bazi/002/033/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "zq-05",
+      "sourceId": "zq-nlc",
+      "categoryIds": [
+        "ziping"
+      ],
+      "topic": "正官",
+      "title": "李参政例的合煞留官",
+      "location": "〈论正官〉李参政命",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-11jh010455-35296_%E5%AD%90%E5%B9%B3%E7%9C%9F%E8%A9%AE.pdf#page=99",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "zq-06",
+      "sourceId": "zq-xu",
+      "categoryIds": [
+        "ziping",
+        "balance"
+      ],
+      "topic": "正官",
+      "title": "李参政例兼看印化煞",
+      "location": "〈论正官〉李参政命·徐注",
+      "url": "https://luckclub.cn/bazi/002/033/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "dt-01",
+      "sourceId": "ditian-jy",
+      "categoryIds": [
+        "balance",
+        "climate"
+      ],
+      "topic": "甲木",
+      "title": "甲木见火与寒暖",
+      "location": "〈天干论〉甲木正文及原书注文",
+      "url": "https://zh.wikisource.org/w/index.php?title=滴天髓/02&oldid=3211656",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "dt-02",
+      "sourceId": "ditian-jy",
+      "categoryIds": [
+        "balance"
+      ],
+      "topic": "甲木",
+      "title": "火炽乘龙与水荡骑虎",
+      "location": "〈天干论〉甲木原书注文",
+      "url": "https://zh.wikisource.org/w/index.php?title=滴天髓/02&oldid=3211656",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "dt-03",
+      "sourceId": "ditian-jy",
+      "categoryIds": [
+        "balance"
+      ],
+      "topic": "气势",
+      "title": "源头与流向",
+      "location": "〈源流论〉第02–06段",
+      "url": "https://changxianyi.com/guji/ditian/ws-20260914/chapter-019/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "dt-04",
+      "sourceId": "ditian-cw",
+      "categoryIds": [
+        "balance"
+      ],
+      "topic": "旺衰",
+      "title": "得时失令仍需看全局",
+      "location": "通神论〈衰旺〉任氏注",
+      "url": "https://www.quanxue.cn/qt_mingxiang/ditian/ditian19.html",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "qt-01",
+      "sourceId": "qiongtong",
+      "categoryIds": [
+        "climate"
+      ],
+      "topic": "甲木",
+      "title": "午月甲木的调候顺序",
+      "location": "〈三夏甲木〉五月段",
+      "url": "https://changxianyi.com/guji/qiongtong/ws-20260914/chapter-006/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "qt-02",
+      "sourceId": "qiongtong",
+      "categoryIds": [
+        "climate"
+      ],
+      "topic": "戊土",
+      "title": "春月戊土分月看丙甲癸",
+      "location": "〈三春戊土〉第01–03段",
+      "url": "https://changxianyi.com/guji/qiongtong/ws-20260914/chapter-023/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "sf-01",
+      "sourceId": "shenfeng",
+      "categoryIds": [
+        "remedy",
+        "ziping"
+      ],
+      "topic": "病药",
+      "title": "先定位命局中的病和药",
+      "location": "〈病药说类〉",
+      "url": "https://www.qj.hk/jingdian/book/920/13395.html",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "sm-01",
+      "sourceId": "sanming",
+      "categoryIds": [
+        "luming"
+      ],
+      "topic": "纳音",
+      "title": "纳音立于六十干支",
+      "location": "卷一〈论纳音取象〉",
+      "url": "https://www.shidianguji.com/zh/book/SK1610/chapter/1kf5v6hfwxnaq",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "sm-02",
+      "sourceId": "sanming",
+      "categoryIds": [
+        "luming"
+      ],
+      "topic": "天乙贵人",
+      "title": "天乙按季、按昼夜的不同说法",
+      "location": "卷三〈论天乙贵人〉",
+      "url": "https://www.shidianguji.com/book/SK1610/chapter/1kf5v6v49r605",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "sm-03",
+      "sourceId": "sanming",
+      "categoryIds": [
+        "luming"
+      ],
+      "topic": "驿马",
+      "title": "由三合组查驿马位",
+      "location": "卷三〈论驿马〉",
+      "url": "https://www.shidianguji.com/book/HY1521/chapter/1mgq6ib6dn8ju",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "sm-04",
+      "sourceId": "sanming",
+      "categoryIds": [
+        "timing"
+      ],
+      "topic": "起运",
+      "title": "顺逆及三日折一年",
+      "location": "卷二〈论大运〉",
+      "url": "https://www.shidianguji.com/zh/book/SK1610/chapter/1kf5v6ol1vhnp",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "wx-01",
+      "sourceId": "wuxing",
+      "categoryIds": [
+        "luming"
+      ],
+      "topic": "华盖",
+      "title": "三合墓库的华盖取法",
+      "location": "卷二十〈论华盖〉",
+      "url": "https://www.shidianguji.com/mid-page/7589399401229238323",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "wx-02",
+      "sourceId": "wuxing",
+      "categoryIds": [
+        "luming"
+      ],
+      "topic": "纳音",
+      "title": "纳音与禄马、刑害合看",
+      "location": "卷二十一〈论贵局上〉",
+      "url": "https://www.shidianguji.com/book/7533808921945833506/chapter/1l9qoao7c0npm",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "yh-01",
+      "sourceId": "yuanhai",
+      "categoryIds": [
+        "ziping"
+      ],
+      "topic": "正官",
+      "title": "正官以月支与透干配合来看",
+      "location": "〈正官论〉",
+      "url": "https://gushu.net.cn/guji/易藏/术数/渊海子平-3.html",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "ty-01",
+      "sourceId": "tiyao",
+      "categoryIds": [
+        "hour",
+        "climate"
+      ],
+      "topic": "甲木",
+      "title": "甲日午月按不同时辰分别查",
+      "location": "影印本目录〈甲日午月〉",
+      "url": "https://commons.wikimedia.org/wiki/File:NLC511-51003343-75959_八字提要.pdf",
+      "status": "目录已定位"
+    },
+    {
+      "id": "dt-05",
+      "sourceId": "ditian-jy",
+      "categoryIds": [
+        "timing",
+        "balance"
+      ],
+      "topic": "岁运",
+      "title": "分看岁运冲战与命盘条件",
+      "location": "〈岁运论〉第04–11段",
+      "url": "https://changxianyi.com/guji/ditian/ws-20260914/chapter-009/",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "support-xu",
+      "sourceId": "zq-xu",
+      "categoryIds": [
+        "support"
+      ],
+      "topic": "用神",
+      "title": "徐乐吾论扶抑取用",
+      "location": "〈论用神〉徐注与取用分论",
+      "url": "https://www.diancangwang.cn/xuanxuewushu/32b4b16870fe/5f6907cc2b7a.html",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "support-chen",
+      "sourceId": "mingliyueyan",
+      "categoryIds": [
+        "support",
+        "ziping"
+      ],
+      "topic": "用神",
+      "title": "比较日干与局中财官的强弱",
+      "location": "卷一〈法〉，影印 PDF 第25页附近",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/NLC416-17jh002578-109774_%E7%B2%BE%E9%81%B8%E5%91%BD%E7%90%86%E7%B4%84%E8%A8%80.pdf#page=25",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "bridge-xu",
+      "sourceId": "zq-xu",
+      "categoryIds": [
+        "bridge"
+      ],
+      "topic": "用神",
+      "title": "通关取能联系两方之神",
+      "location": "〈论用神〉徐注·通关",
+      "url": "https://www.diancangwang.cn/xuanxuewushu/32b4b16870fe/5f6907cc2b7a.html",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "special-xu",
+      "sourceId": "zq-xu",
+      "categoryIds": [
+        "special"
+      ],
+      "topic": "用神",
+      "title": "专旺及从化条件",
+      "location": "〈论用神〉徐注·专旺",
+      "url": "https://www.diancangwang.cn/xuanxuewushu/32b4b16870fe/5f6907cc2b7a.html",
+      "status": "已核对来源；供研读"
+    },
+    {
+      "id": "blind-duan-01",
+      "sourceId": "duan-lixiang",
+      "categoryIds": [
+        "image"
+      ],
+      "topic": "象法",
+      "title": "《段氏理象学》：体系与理象参考",
+      "location": "公开目录及出版简介",
+      "url": "https://se.zhangyue.com/book/detail?appId=a6092575&bookId=13254315&bookType=1",
+      "status": "版本已核；全文待取得"
+    },
+    {
+      "id": "blind-duan-02",
+      "sourceId": "duan-zhenbao",
+      "categoryIds": [
+        "image"
+      ],
+      "topic": "宾主",
+      "title": "《命理珍宝》：案例与具体取法参考",
+      "location": "Google Play 公开出版简介",
+      "url": "https://play.google.com/store/books/details?id=Sbx8EAAAQBAJ",
+      "status": "版本已核；全文待取得"
+    },
+    {
+      "id": "blind-duan-03",
+      "sourceId": "duan-mangpai",
+      "categoryIds": [
+        "image"
+      ],
+      "topic": "象法",
+      "title": "《盲派命理》：补充版本登记",
+      "location": "公开书商目录与ISBN",
+      "url": "https://www.xinyi.hk/goods-2637.html?from=rss",
+      "status": "书商版本线索；正文待核"
+    }
+  ]
+}

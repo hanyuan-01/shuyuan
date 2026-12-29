@@ -1,0 +1,6 @@
+/data/
+/knowledge/cases/feedback-pending.json
+.env
+.env.*
+*.tmp
+node_modules/
